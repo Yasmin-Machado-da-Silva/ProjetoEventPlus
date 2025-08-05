@@ -1,0 +1,160 @@
+.lista_eventos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    color: black;
+    min-height: 100vh;
+}
+
+.itens img {
+    height: 20px;
+}
+
+.tabelas {
+    width: 95%;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.tabelas .cabecalhos :first-child {
+    width: 200px;
+}
+.tabelas .cabecalhos :nth-child(2) {
+    width: 270px;
+}
+.tabelas .cabecalhos :nth-child(3) {
+    width: 280px;
+    text-align: start;
+}
+
+.tabelas .itens :nth-child(3) {
+    width:360px;
+    text-align: start;
+}
+
+.tabelas .cabecalhos th {
+    border-bottom: 1px solid #1565C0;
+    width: 150px;
+    padding: 10px 5px;
+    font-size: 16px;
+}
+
+.tabelas table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.itens td {
+    padding: 20px 5px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+.select {
+    border: none;
+    outline: none;
+    padding: 0 5px;
+    width: 100%;
+    max-width: 355px;
+    height: 40px;
+    margin-bottom: 30px;
+    color: black;
+    border-bottom: 1px solid #201849;
+    font-size: 16px;
+}
+
+.lista_eventos h1 {
+    border-bottom: 1px solid #1565C0;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    width: 80%;
+}
+
+/* Responsivo para tablets */
+/* @media (max-width: 1024px) {
+    .tabelas .cabecalhos :first-child,
+    .tabelas .cabecalhos :nth-child(2),
+    .tabelas .cabecalhos :nth-child(3) {
+        width: auto;
+    }
+    
+    .tabelas .itens :nth-child(3) {
+        width: auto;
+        text-align: center;
+    }
+} */
+
+/* Responsivo para mobile */
+/* @media (max-width: 768px) {
+    .lista_eventos {
+        padding: 20px 15px;
+        height: auto;
+    }
+    
+    .tabelas {
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+        margin-top: 20px;
+    }
+    
+    .tabelas table {
+        min-width: 600px; /* Permite scroll horizontal em tabelas muito largas */
+    
+    
+    /* .tabelas .cabecalhos th,
+    .itens td {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+    
+    .select {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 20px;
+    }
+    
+    .lista_eventos h1 {
+        font-size: 24px;
+        width: 100%;
+    } */
+
+
+/* Responsivo para telas pequenas (360px) */
+/* @media (max-width: 480px) {
+    .lista_eventos h1 {
+        font-size: 20px;
+    }
+    
+    .tabelas {
+        position: relative;
+    }
+    
+    .tabelas table {
+        min-width: 100%;
+    }
+    
+    /* Ocultar colunas menos importantes em telas muito pequenas */
+    /* .tabelas .cabecalhos th:nth-child(3),
+    .itens td:nth-child(3) {
+        display: none;
+    }
+    
+    .itens img {
+        height: 16px;
+    } */
+
+
+/* Estilo para o scroll horizontal em mobile */
+/* @media (max-width: 768px) {
+    /* .tabelas::-webkit-scrollbar {
+        height: 5px;
+    } */
+    
+    /* .tabelas::-webkit-scrollbar-thumb {
+        background: #1565C0;
+        border-radius: 10px;
+    } */
